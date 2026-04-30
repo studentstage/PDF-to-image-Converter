@@ -1,0 +1,10 @@
+# PDF Converter Icon (Large)
+
+This should be a 512x512 PNG icon for the PWA.
+Same design as icon-192.png but at higher resolution.
+
+The icon should be:
+- 512x512 pixels
+- PNG format
+- High quality for app stores
+- Crisp at all sizes

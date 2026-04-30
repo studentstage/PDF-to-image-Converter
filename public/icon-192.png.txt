@@ -1,0 +1,16 @@
+# PDF Converter Icon
+
+This should be a 192x192 PNG icon for the PWA.
+Create a simple icon with a PDF document and image conversion arrows.
+
+You can use tools like:
+- Canva
+- Figma
+- Inkscape
+- Or online icon generators
+
+The icon should be:
+- 192x192 pixels
+- PNG format
+- Include the app branding
+- Work well at small sizes
